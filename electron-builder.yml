@@ -1,0 +1,26 @@
+appId: com.acyrx.app
+productName: Acyrx
+copyright: Copyright © 2024 Acyrx
+
+directories:
+  output: dist-electron
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+
+mac:
+  category: public.app-category.developer-tools
+  darkModeSupport: true
+  target:
+    - target: dmg
+    - target: zip
+
+win:
+  target:
+    - target: nsis
+
+linux:
+  target:
+    - target: AppImage
